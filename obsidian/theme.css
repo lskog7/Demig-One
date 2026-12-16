@@ -1,0 +1,101 @@
+/* Demig One Light */
+.theme-light {
+  --color-base-00: #f5f5f2;
+  --color-base-05: #f0f0ed;
+  --color-base-10: #ebebe8;
+  --color-base-20: #eaeaeb;
+  --color-base-25: #dedfe1;
+  --color-base-30: #d0d2d7;
+  --color-base-35: #c1c4cb;
+  --color-base-40: #a3a8b2;
+  --color-base-50: #636974;
+  --color-base-60: #626875;
+  --color-base-70: #565d69;
+  --color-base-100: #383a42;
+
+  --accent-h: 220.9655;
+  --accent-s: 59.6708%;
+  --accent-l: 47.6471%;
+  --color-red-rgb: 188, 53, 48;
+  --color-orange-rgb: 157, 78, 28;
+  --color-yellow-rgb: 138, 87, 0;
+  --color-green-rgb: 57, 117, 42;
+  --color-cyan-rgb: 0, 115, 146;
+  --color-blue-rgb: 49, 95, 194;
+  --color-purple-rgb: 166, 38, 164;
+  --color-pink-rgb: 160, 0, 149;
+  --text-selection: #d0dffc;
+  --text-on-accent: #ffffff;
+  --code-operator: var(--text-normal);
+}
+
+/* Demig One Dark */
+.theme-dark {
+  --color-base-00: #21252b;
+  --color-base-05: #24282f;
+  --color-base-10: #282c34;
+  --color-base-20: #292d35;
+  --color-base-25: #30353e;
+  --color-base-30: #3b414c;
+  --color-base-35: #4a5361;
+  --color-base-40: #626e7e;
+  --color-base-50: #939fb0;
+  --color-base-60: #9ca7b9;
+  --color-base-70: #abb5c4;
+  --color-base-100: #c8ced9;
+
+  --accent-h: 210;
+  --accent-s: 83.8235%;
+  --accent-l: 73.3333%;
+  --color-red-rgb: 241, 141, 150;
+  --color-orange-rgb: 235, 173, 133;
+  --color-yellow-rgb: 237, 199, 136;
+  --color-green-rgb: 169, 207, 138;
+  --color-cyan-rgb: 120, 204, 213;
+  --color-blue-rgb: 130, 187, 244;
+  --color-purple-rgb: 213, 162, 233;
+  --color-pink-rgb: 235, 170, 207;
+  --text-selection: #364861;
+  --text-on-accent: #21252b;
+  --code-operator: var(--color-purple);
+}
+
+.theme-light,
+.theme-dark {
+  --font-monospace-theme: "JetBrains Mono";
+  --color-red: rgb(var(--color-red-rgb));
+  --color-orange: rgb(var(--color-orange-rgb));
+  --color-yellow: rgb(var(--color-yellow-rgb));
+  --color-green: rgb(var(--color-green-rgb));
+  --color-cyan: rgb(var(--color-cyan-rgb));
+  --color-blue: rgb(var(--color-blue-rgb));
+  --color-purple: rgb(var(--color-purple-rgb));
+  --color-pink: rgb(var(--color-pink-rgb));
+
+  --interactive-accent: var(--color-accent);
+  --color-accent-2: color-mix(in srgb, var(--color-accent) 75%, var(--text-normal));
+  --nav-item-background-active: var(--text-selection);
+  --nav-item-color-active: var(--text-normal);
+  --blockquote-border-color: var(--color-blue);
+  --h1-color: var(--color-purple);
+  --h2-color: var(--h1-color);
+  --h3-color: var(--h1-color);
+  --h4-color: var(--h1-color);
+  --h5-color: var(--h1-color);
+  --h6-color: var(--h1-color);
+
+  --code-comment: var(--color-base-60);
+  --code-function: var(--color-blue);
+  --code-important: var(--color-yellow);
+  --code-keyword: var(--color-purple);
+  --code-property: var(--color-cyan);
+  --code-punctuation: var(--text-normal);
+  --code-string: var(--color-green);
+  --code-tag: var(--color-red);
+  --code-value: var(--color-yellow);
+}
+
+.markdown-rendered :not(pre) > code,
+.cm-inline-code {
+  --code-normal: var(--color-green);
+}

@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Demig One Dark",
+  "version": "1.0.0",
+  "description": "Тёмная палитра Demig One для Chrome.",
+  "theme": {
+    "colors": {
+      "frame": [33, 37, 43],
+      "frame_inactive": [33, 37, 43],
+      "background_tab": [33, 37, 43],
+      "background_tab_inactive": [33, 37, 43],
+      "tab_background_text": [156, 167, 185],
+      "tab_background_text_inactive": [156, 167, 185],
+      "tab_text": [200, 206, 217],
+      "toolbar": [51, 55, 61],
+      "toolbar_text": [200, 206, 217],
+      "toolbar_button_icon": [200, 206, 217],
+      "bookmark_text": [200, 206, 217],
+      "omnibox_background": [33, 37, 43],
+      "omnibox_text": [200, 206, 217],
+      "ntp_background": [33, 37, 43],
+      "ntp_header": [51, 55, 61],
+      "ntp_text": [200, 206, 217],
+      "ntp_link": [130, 187, 244]
+    }
+  }
+}

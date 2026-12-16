@@ -1,0 +1,33 @@
+{
+  "name": "demig-one",
+  "displayName": "Demig One",
+  "description": "Demig One Light and Dark color themes",
+  "publisher": "local",
+  "version": "1.0.0",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "license": "MIT",
+  "contributes": {
+    "themes": [
+      {
+        "label": "Demig One Light",
+        "uiTheme": "vs",
+        "path": "./themes/demig-one-light.json"
+      },
+      {
+        "label": "Demig One Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/demig-one-dark.json"
+      }
+    ]
+  },
+  "files": [
+    "themes/*.json",
+    "README.md",
+    "LICENSE.txt"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Demig One Light",
+  "version": "1.0.0",
+  "description": "Светлая палитра Demig One для Chrome.",
+  "theme": {
+    "colors": {
+      "frame": [225, 225, 224],
+      "frame_inactive": [225, 225, 224],
+      "background_tab": [225, 225, 224],
+      "background_tab_inactive": [225, 225, 224],
+      "tab_background_text": [86, 93, 105],
+      "tab_background_text_inactive": [86, 93, 105],
+      "tab_text": [56, 58, 66],
+      "toolbar": [245, 245, 242],
+      "toolbar_text": [56, 58, 66],
+      "toolbar_button_icon": [56, 58, 66],
+      "bookmark_text": [56, 58, 66],
+      "omnibox_background": [225, 225, 224],
+      "omnibox_text": [56, 58, 66],
+      "ntp_background": [245, 245, 242],
+      "ntp_header": [225, 225, 224],
+      "ntp_text": [56, 58, 66],
+      "ntp_link": [49, 95, 194]
+    }
+  }
+}

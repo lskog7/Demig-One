@@ -1,0 +1,41 @@
+@import url("demig-one.css");
+
+@-moz-document url("chrome://browser/content/browser.xhtml") {
+  @media (forced-colors: none) {
+    :root {
+      color-scheme: light dark !important;
+      --toolbox-background-color: var(--demig-canvas) !important;
+      --toolbox-background-color-inactive: var(--demig-canvas) !important;
+      --toolbox-text-color: var(--demig-text) !important;
+      --toolbox-text-color-inactive: var(--demig-muted) !important;
+      --toolbar-background-color: var(--demig-surface) !important;
+      --toolbar-text-color: var(--demig-text) !important;
+      --toolbarbutton-icon-fill: var(--demig-text) !important;
+      --toolbarbutton-icon-fill-attention: var(--demig-accent) !important;
+      --toolbarbutton-background-color-hover: var(--demig-selection) !important;
+      --toolbarbutton-background-color-active: var(--demig-selection) !important;
+      --toolbar-field-background-color: var(--demig-canvas) !important;
+      --toolbar-field-text-color: var(--demig-text) !important;
+      --toolbar-field-text-color-focus: var(--demig-text) !important;
+      --toolbar-field-border-color: var(--demig-border) !important;
+      --toolbar-field-border-color-focus: var(--demig-accent) !important;
+      --lwt-toolbar-field-highlight: var(--demig-selection) !important;
+      --lwt-toolbar-field-highlight-text: var(--demig-text) !important;
+      --tab-background-color-selected: var(--demig-selection) !important;
+      --tab-text-color-selected: var(--demig-text) !important;
+      --tab-border-color-selected: var(--demig-accent) !important;
+      --chrome-content-separator-color: var(--demig-border) !important;
+      --panel-background: var(--demig-surface) !important;
+      --panel-color: var(--demig-text) !important;
+      --panel-border-color: var(--demig-border) !important;
+      --sidebar-background-color: var(--demig-canvas) !important;
+      --sidebar-text-color: var(--demig-text) !important;
+      --sidebar-border-color: var(--demig-border) !important;
+    }
+
+    #urlbar {
+      --urlbar-background-color: var(--demig-canvas) !important;
+      --urlbar-background-color-focus: var(--demig-canvas) !important;
+    }
+  }
+}

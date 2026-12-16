@@ -1,0 +1,13 @@
+@-moz-document url("chrome://browser/content/browser.xhtml"), url("about:home"), url("about:newtab") {
+  @media (forced-colors: none) {
+    :root {
+      --demig-canvas: light-dark(#f5f5f2, #21252b);
+      --demig-surface: light-dark(#e1e1e0, #33373d);
+      --demig-border: light-dark(#c6c6c6, #4b4f56);
+      --demig-text: light-dark(#383a42, #c8ced9);
+      --demig-muted: light-dark(#626875, #9ca7b9);
+      --demig-accent: light-dark(#315fc2, #82bbf4);
+      --demig-selection: light-dark(#d0dffc, #364861);
+    }
+  }
+}

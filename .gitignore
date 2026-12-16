@@ -1,0 +1,5 @@
+.DS_Store
+Cached Theme.pak
+*.vsix
+*.xpi
+node_modules/

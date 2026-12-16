@@ -1,0 +1,16 @@
+@import url("demig-one.css");
+
+@-moz-document url("about:home"), url("about:newtab") {
+  @media (forced-colors: none) {
+    body {
+      --newtab-background-color: var(--demig-canvas) !important;
+      --newtab-background-color-secondary: var(--demig-surface) !important;
+      --newtab-background-card: var(--demig-surface) !important;
+      --newtab-text-primary-color: var(--demig-text) !important;
+      --newtab-text-secondary-color: var(--demig-muted) !important;
+      --newtab-element-hover-color: var(--demig-selection) !important;
+      --newtab-element-active-color: var(--demig-selection) !important;
+      --link-color: var(--demig-accent) !important;
+    }
+  }
+}
