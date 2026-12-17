@@ -2,6 +2,6 @@
   "name": "demig-one-desktop",
   "version": "1.0.0",
   "exports": {
-    "./gui-experimental": "./gui-experimental.cjs"
+    "./gui-experimental": "./plugin.toml"
   }
 }

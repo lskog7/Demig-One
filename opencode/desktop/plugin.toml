@@ -1,0 +1,6 @@
+id = "demig-one-desktop"
+name = "Demig One"
+version = "1.0.0"
+contract = "1.21"
+description = "Demig One color theme for OpenCode Desktop."
+entry = "init.js"
